@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spinball — a pinball game that tells a story</title>
+<meta name="description" content="Spinball is a pinball demo for PC: honest physics, a guide called Alma, and a ball that pays for every power with a memory.">
+<meta property="og:title" content="Spinball — a pinball game that tells a story">
+<meta property="og:description" content="You are the ball. Three tables, one guardian, and a guide who tells you what every power costs.">
+<meta property="og:image" content="assets/table-01.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a141c">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="assets/fonts/Cantarell-Bold.otf" as="font" type="font/otf" crossorigin>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">SPINBALL</a>
+  <nav>
+    <a href="#game">The game</a>
+    <a href="#tables">Tables</a>
+    <a href="#story">Story</a>
+    <a href="#editor">Editor</a>
+    <a class="cta small" href="#play">Play the demo</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="kicker">Act I · playable demo</p>
+      <h1>You are the ball.</h1>
+      <p class="lead">A pinball game with honest physics, three tables, one guardian — and a guide who
+        tells you what every power will cost you.</p>
+      <div class="actions">
+        <a class="cta" href="#play">Play the demo</a>
+        <a class="ghost" href="#game">See how it plays</a>
+      </div>
+      <p class="meta">Windows · Linux · about one hour of play · free</p>
+    </div>
+    <div class="hero-shot">
+      <img src="assets/table-01.png" alt="The first table of Spinball, seen from the player camera">
+    </div>
+  </section>
+
+  <section id="game" class="band">
+    <h2>A pinball machine that remembers.</h2>
+    <div class="cards">
+      <article>
+        <span class="num">01</span>
+        <h3>Physics first</h3>
+        <p>Two flippers, a nudge, a real 2D ball in a tilted 3D room. If you lose, it is your timing.</p>
+      </article>
+      <article>
+        <span class="num">02</span>
+        <h3>Equipment changes the body</h3>
+        <p>An alloy makes the ball heavier. A cover makes the surface slippery. You feel it in your hands,
+          not in a menu.</p>
+      </article>
+      <article>
+        <span class="num">03</span>
+        <h3>Every power has a price</h3>
+        <p>Alma warns you: each shard you absorb takes something away. The demo gives you the choice,
+          not the bill.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="tables" class="split">
+    <div class="split-copy">
+      <p class="kicker">One table, one idea</p>
+      <h2>Three rooms of the same machine.</h2>
+      <ul class="list">
+        <li><strong>The Threshold</strong> — three targets, then the guardian. Learn to aim.</li>
+        <li><strong>The Well</strong> — gravity wins; you push the ball back up two ramps.</li>
+        <li><strong>The Gears</strong> — keep a sequence under pressure, or lose the thread.</li>
+      </ul>
+      <p class="note">Plus one challenge table for players who want a score to beat.</p>
+    </div>
+    <figure class="split-shot">
+      <img src="assets/table-gears.png" alt="The Gears table">
+      <figcaption>The Gears — four targets, in order.</figcaption>
+    </figure>
+  </section>
+
+  <section id="story" class="band story">
+    <div class="quote">
+      <p>“You will absorb the others, and it will cost you memories.”</p>
+      <cite>Alma, the last clockmaker</cite>
+    </div>
+    <div class="story-copy">
+      <h2>Someone is talking to you between tables.</h2>
+      <p>The world is a dead machine the size of a city. The ball wakes up with no memory. Alma explains
+        what to do, sounds tired, and does not tell you everything.</p>
+      <p class="note">The demo is honest about its size: one act, one boss, one ending. The choice at the
+        end is the next step, not a promise.</p>
+    </div>
+  </section>
+
+  <section id="editor" class="split reverse">
+    <div class="split-copy">
+      <p class="kicker">Level editor</p>
+      <h2>Build your own table.</h2>
+      <p>Place walls, bumpers and flippers, test the table in place, and share it with a file. The editor
+        is how a three-person team keeps producing content.</p>
+      <p class="note">Keyboard only. No account, no server.</p>
+    </div>
+    <figure class="split-shot">
+      <img src="assets/editor.png" alt="The level editor of Spinball">
+      <figcaption>The editor — place, test, share.</figcaption>
+    </figure>
+  </section>
+
+  <section id="play" class="play">
+    <h2>Play the demo</h2>
+    <p class="lead">One table to start, three minutes per run. Press space and the ball drops.</p>
+    <div class="play-actions">
+      <a class="cta" href="#" data-demo>Open the browser demo</a>
+      <a class="ghost" href="#" data-download>Download for Windows</a>
+    </div>
+    <p class="note" data-demo-note>Controls: Q and D flip, A and E nudge, 1–2–3 powers, F forge, Tab menu.</p>
+  </section>
+
+  <section class="facts">
+    <div><span>1 h</span><small>of play in the demo</small></div>
+    <div><span>4</span><small>tables, one boss</small></div>
+    <div><span>312</span><small>automated tests</small></div>
+    <div><span>0 €</span><small>spent, made by hand</small></div>
+  </section>
+
+  <section id="team" class="team">
+    <h2>Made by three students</h2>
+    <p>Alexis Trechot — code, physics, tools · Mohamed Saidanne — level design and testing ·
+      Jean-Baptiste LARGERON — business and communication</p>
+    <p class="note">Built with Unity 6. This page has no trackers.</p>
+  </section>
+
+</main>
+
+<footer>
+  <span>Spinball — Act I</span>
+  <span class="dot">·</span>
+  <a href="#top">Back to top</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
