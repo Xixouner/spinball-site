@@ -1,0 +1,31 @@
+SPINBALL — press kit
+
+Title: Spinball — Act I (playable demo)
+Studio: Neon Forge Studio (student project)
+Team: Alexis Trechot (code, physics, tools), Mohamed Saidanne (level design, testing),
+      Jean-Baptiste LARGERON (business, communication)
+Platform: Windows, Linux
+Price: free demo
+Play time: about one hour
+
+Palette
+  slate   #0A141C
+  cream   #EDE8DB
+  copper  #F2AD7A
+  sage    #94D1A8
+  cyan    #75D1E6
+  danger  #D16657
+
+Typeface: Cantarell Bold / Regular (OFL)
+
+Files
+  logo.png            wordmark, transparent background
+  palette.png         colour reference
+  screenshot-1.jpg    The Threshold
+  screenshot-2.jpg    The Gears
+  screenshot-3.jpg    Level editor
+
+One-line pitch
+  A pinball game where you play the ball, and every power you take costs a memory.
+
+Contact: github.com/Xixouner/spinball-site
